@@ -6,15 +6,13 @@ Momentality is an AI-powered life assistant built specifically for working mothe
 
 Today, working parents juggle Google Calendar for work, a shared family calendar, school emails, nanny schedules in a group chat, grocery lists in a notes app, and reminders scattered across their phone. That fragmentation creates stress, dropped balls, and communication gaps. Momentality solves this by consolidating everything into a single platform with an intelligent AI layer on top.
 
-> This is a **frontend-only MVP**. All data is hardcoded mock data. No backend, no database, no APIs.
-
 ---
 
 ## Live Preview
 
 | Route              | Description                          |
 | ------------------ | ------------------------------------ |
-| `/`                | Marketing landing page (11 sections) |
+| `/`                | Marketing landing page               |
 | `/demo`            | Dashboard / Morning Brief            |
 | `/demo/calendar`   | Family Calendar                      |
 | `/demo/tasks`      | Task Manager                         |
@@ -127,11 +125,11 @@ momentality/
 
 All demo data revolves around the Chen family:
 
-| Person          | Role                          | Calendar Colour  |
-| --------------- | ----------------------------- | ---------------- |
-| **Sarah Chen**  | Mom (logged-in user)          | Blue `#3B82F6`   |
-| **Marcus Chen** | Dad                           | Green `#22C55E`  |
-| **Emma Chen**   | Daughter, age 8               | Pink `#EC4899`   |
-| **Liam Chen**   | Son, age 5                    | Orange `#F97316` |
-| Maria Gonzalez  | Nanny (Mon–Thu, 12–6pm)       | —                |
-| Ruth Chen       | Grandma backup (Fri/weekends) | —                |
+| Person             | Role                          | Calendar Colour  |
+| ------------------ | ----------------------------- | ---------------- |
+| **Sarah Chen**     | Mom (logged-in user)          | Blue `#3B82F6`   |
+| **Marcus Chen**    | Dad                           | Green `#22C55E`  |
+| **Emma Chen**      | Daughter, age 8               | Pink `#EC4899`   |
+| **Liam Chen**      | Son, age 5                    | Orange `#F97316` |
+| **Maria Gonzalez** | Nanny (Mon–Thu, 12–6pm)       | —                |
+| **Ruth Chen**      | Grandma backup (Fri/weekends) | —                |
